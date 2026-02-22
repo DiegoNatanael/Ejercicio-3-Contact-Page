@@ -21,8 +21,8 @@ En este reto deberás desarrollar una página de contacto utilizando HTML y CSS.
 ---
 
 ## 🔗 Enlace al proyecto
-- Repositorio en GitHub: [Pega aquí tu enlace]  
-- Deploy: [LINK]
+- Repositorio en GitHub: https://github.com/DiegoNatanael/Ejercicio-3-Contact-Page  
+- Deploy: https://diegonatanael.github.io/Ejercicio-3-Contact-Page/
 ---
 
 ## 📝 Reflexión
