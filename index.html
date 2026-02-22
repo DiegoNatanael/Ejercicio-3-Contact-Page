@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+  <link rel="stylesheet" href="styles/styles.css" />
+  <title>Contact Page</title>
+</head>
+
+<body>
+  <nav class="nav">
+    <img src="resources/Logo.svg" alt="Becv Logo" />
+  </nav>
+  <main class="main">
+    <h1 class="title">Interested in our<br>business pricing?</h1>
+    <div class="text-container">
+      <p class="subtitle">Fill out the form to view details and we’ll<br>contact you as soon as possible.</p>
+    </div>
+
+    <form class="form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Ethan Johnson" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Company Email</label>
+          <input type="email" id="email" placeholder="ethan@johnson.com" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="company-size">Company Size</label>
+          <div class="select-wrapper">
+            <select id="company-size">
+              <option value="50-100 employees" selected>50-100 employees</option>
+              <option value="150-200 employees">150-200 employees</option>
+              <option value="200+ employees">200+ employees</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <div class="select-wrapper">
+            <select id="subject">
+              <option value="Building Landing pages" selected>Building Landing pages</option>
+              <option value="Custom Solutions">Custom Solutions</option>
+              <option value="Support">Support</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="message">Message</label>
+        <textarea name="message" id="message" placeholder="Enter your message">50-100 employees</textarea>
+      </div>
+
+      <button type="submit" class="send-button">Contact Sales</button>
+    </form>
+  </main>
+  <div class="author-info">Coded by <a href="https://github.com/DiegoNatanael">Natanael</a></div>
+</body>
+
+</html>
